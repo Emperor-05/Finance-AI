@@ -1,0 +1,21 @@
+# FinanceAI — FastAPI Backend
+fastapi>=0.115.0
+uvicorn>=0.30.0
+motor>=3.3.0
+pymongo>=4.6.0
+python-jose[cryptography]>=3.3.0
+bcrypt>=4.0.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic[email]>=2.0.0
+email-validator>=2.0.0
+
+# AI Stock Analysis Agent
+langchain-groq>=0.2.0
+langchain-core>=0.3.0
+langgraph>=0.2.0
+yfinance>=0.2.50
+pandas>=2.0.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+httpx>=0.27.0
