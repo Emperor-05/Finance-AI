@@ -42,5 +42,5 @@ FinanceAI operates on a decoupled architecture optimized for real-time AI intera
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/Emperor-05/Finance-AI.git](https://github.com/Emperor-05/Finance-AI.git)
+git clone https://github.com/ritheesh-reddy/Finance-AI.git
 cd Finance-AI
